@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSRF Test</title>
+</head>
+<body>
+    <form method="POST">
+        {{ form.hidden_tag() }}  <!-- CSRF токен тут -->
+
+        {{ form.name.label }}<br>
+        {{ form.name() }}<br><br>
+
+        {{ form.submit() }}
+    </form>
+</body>
+</html>
